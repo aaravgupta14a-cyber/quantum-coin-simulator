@@ -30,7 +30,4 @@ Built a Qiskit-based single-qubit simulator using a Hadamard gate to
 demonstrate superposition; ran repeated measurements and visualized
 outcome probabilities with Matplotlib.
 
-## Note
-This is a reconstructed, clean version based on the project details
-discussed in ChatGPT. Verify it against your original notebook before
-claiming it is the exact original source.
+
